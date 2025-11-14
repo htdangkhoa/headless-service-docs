@@ -1,0 +1,9 @@
+{
+  "label": "Features",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "features",
+    "description": "Features supported by Headless Service."
+  }
+}

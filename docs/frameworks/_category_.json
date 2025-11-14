@@ -1,0 +1,9 @@
+{
+  "label": "Frameworks",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "frameworks",
+    "description": "Frameworks supported by Headless Service."
+  }
+}

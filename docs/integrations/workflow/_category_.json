@@ -1,0 +1,9 @@
+{
+  "label": "Workflow",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "slug": "integrations/workflow",
+    "description": "Workflow automation integrations for Headless Service."
+  }
+}
